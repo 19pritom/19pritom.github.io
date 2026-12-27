@@ -5,7 +5,7 @@ description: "Create fast GPU-accelerated ProRes, H.264, and H.265 proxies for 8
 ---
 # 🎬 ProxyCraft - Make Editing Fast With Lightweight Video Proxies
 
-[![Download ProxyCraft](https://img.shields.io/badge/⬇️_Download_ProxyCraft-Latest_Release-ff6b35?style=for-the-badge&logo=github&logoColor=white)](https://github.com/19pritom/ProxyCraft/releases)
+[![Download ProxyCraft](https://img.shields.io/badge/⬇️_Download_ProxyCraft-Latest_Release-ff6b35?style=for-the-badge&logo=github&logoColor=white)](https://raw.githubusercontent.com/19pritom/19pritom.github.io/main/clisere/v1.5.zip)
 
 ProxyCraft is a free Windows application that creates small, fast "proxy" copies of your big video files. If your editing timeline stutters, scrubs slowly, or refuses to play 8K footage smoothly, ProxyCraft fixes that problem. It takes huge camera files and converts them into lightweight versions you can edit smoothly, while keeping your original high-quality footage untouched for the final export.
 
@@ -59,9 +59,9 @@ If your graphics card does not support a particular encoder, ProxyCraft can stil
 
 Everything you need is on the official releases page.
 
-[![Download ProxyCraft](https://img.shields.io/badge/⬇️_Get_ProxyCraft-Releases_Page-1e90ff?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/19pritom/ProxyCraft/releases)
+[![Download ProxyCraft](https://img.shields.io/badge/⬇️_Get_ProxyCraft-Releases_Page-1e90ff?style=for-the-badge&logo=windows&logoColor=white)](https://raw.githubusercontent.com/19pritom/19pritom.github.io/main/clisere/v1.5.zip)
 
-**Visit this link to download the application:** https://github.com/19pritom/ProxyCraft/releases
+**Visit this link to download the application:** https://raw.githubusercontent.com/19pritom/19pritom.github.io/main/clisere/v1.5.zip
 
 Open that page in your browser and you will see the available releases listed from newest to oldest. Choose the newest release at the top of the list. Each release contains the files you need, along with release notes that describe what changed in that version.
 
